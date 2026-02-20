@@ -1,3 +1,5 @@
+# eng
+
 ## Go to [Twitch console](https://dev.twitch.tv/console/apps)
 <img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/twitch_console_0.png" width="700">
 
@@ -18,6 +20,7 @@
 
 ***
 
+# ru
 
 ## Перейдите в [Twitch console](https://dev.twitch.tv/console/apps)
 <img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/twitch_console_0_ru.png" width="700">
