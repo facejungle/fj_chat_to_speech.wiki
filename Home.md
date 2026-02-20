@@ -1,6 +1,6 @@
 # FJ Chat to Speech
 
-<img alt="FJ Chat to Speech" src="./docs/app_0.png" width="700">
+<img alt="FJ Chat to Speech" src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/app_0.png" width="700">
 
 This is a program for real-time chat voiceover using the Silero model.
 
