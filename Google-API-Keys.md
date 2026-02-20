@@ -1,4 +1,4 @@
-# Generating Google API Keys
+# eng
 
 ## 1. Create new project
 ### Go to [Google Console](https://console.cloud.google.com/)
@@ -26,7 +26,7 @@ https://console.cloud.google.com/apis/api/youtube.googleapis.com/
 <img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_2.png" width="350">
 
 
-# Генерация ключей Google API 
+# ru 
 
 ## 1. Создайте новый проект
 ### Перейдите в [Google Console](https://console.cloud.google.com/)
