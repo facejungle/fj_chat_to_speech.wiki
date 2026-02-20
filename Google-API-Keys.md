@@ -1,29 +1,29 @@
 # eng
 
 ## 1. Create new project
-### Go to [Google Console](https://console.cloud.google.com/)
+### Go to <a href="https://console.cloud.google.com/" target="_blank">Google Console</a>
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_0.png" width="700">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_0.png" width="900">
 
 ### Open project picker (Ctrl + O) and press a New project
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_1.png" width="700">
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_2.png" width="700">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_1.png" width="900">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_2.png" width="900">
 
 ## 2. Enable YouTube Data API v3
 
-https://console.cloud.google.com/apis/api/youtube.googleapis.com/
+<a href="https://console.cloud.google.com/apis/api/youtube.googleapis.com/" target="_blank">Enable YouTube Data API v3</a>
 
 ## 3. Create API Key
 
 ### Go to [APIs & Services > Credentials](https://console.cloud.google.com/apis/credentials)
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_0.png" width="700">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_0.png" width="900">
 
 <br>
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_1.png" width="350">
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_2.png" width="350">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_1.png" width="500">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_2.png" width="500">
 
 
 ***
