@@ -26,6 +26,9 @@ https://console.cloud.google.com/apis/api/youtube.googleapis.com/
 <img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_2.png" width="350">
 
 
+***
+
+
 # ru 
 
 ## 1. Создайте новый проект
