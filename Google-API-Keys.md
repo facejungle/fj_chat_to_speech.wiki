@@ -32,26 +32,26 @@ https://console.cloud.google.com/apis/api/youtube.googleapis.com/
 # ru 
 
 ## 1. Создайте новый проект
-### Перейдите в [Google Console](https://console.cloud.google.com/)
+### Перейдите в <a href="https://console.cloud.google.com/" target="_blank">Google Console</a>
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_0.png" width="700">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_0.png" width="900">
 
 ### Откройте окно выбора проекта (Ctrl + O) и нажмите «Новый проект».
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_1.png" width="700">
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_2.png" width="700">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_1.png" width="900">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_project_2.png" width="900">
 
 ## 2. Включите YouTube Data API v3
 
-https://console.cloud.google.com/apis/api/youtube.googleapis.com/
+<a href="https://console.cloud.google.com/apis/api/youtube.googleapis.com/" target="_blank">Включите YouTube Data API v3</a>
 
 ## 3. Создайте API ключ
 
 ### Перейдите в [APIs & Services > Credentials](https://console.cloud.google.com/apis/credentials)
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_0.png" width="700">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_0.png" width="900">
 
 <br>
 
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_1.png" width="350">
-<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_2.png" width="350">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_1.png" width="500">
+<img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_2.png" width="500">
