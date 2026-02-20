@@ -16,7 +16,7 @@
 
 ## 3. Create API Key
 
-### Go to [APIs & Services > Credentials](https://console.cloud.google.com/apis/credentials)
+### Go to <a href="https://console.cloud.google.com/apis/credentials" target="_blank">APIs & Services > Credentials</a>
 
 <img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_0.png" width="900">
 
@@ -47,7 +47,7 @@
 
 ## 3. Создайте API ключ
 
-### Перейдите в [APIs & Services > Credentials](https://console.cloud.google.com/apis/credentials)
+### Перейдите в <a href="https://console.cloud.google.com/apis/credentials" target="_blank">APIs & Services > Credentials</a>
 
 <img src="https://github.com/facejungle/fj_chat_to_speech/blob/main/docs/console_api_key_0.png" width="900">
 
